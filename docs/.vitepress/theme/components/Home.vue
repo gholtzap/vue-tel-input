@@ -21,7 +21,7 @@
     </section>
 
     <section class="content">
-      <div style="width: 500px; margin: 0 auto;">
+      <div style="max-width: 500px; margin: 0 auto;">
         <vue-tel-input v-model="phoneModel"
                        v-bind="options"
                        @onInput="onInput" />
@@ -236,5 +236,24 @@ export default {
   border-radius: 10px;
   border: 2px dashed var(--vp-c-bg-elv-up);
   padding: 10px;
+}
+
+@media screen and (max-width: 600px) {
+  .home .vti__dropdown-list {
+    max-width: 100vw;
+  }
+
+  .home .formResults {
+    flex-direction: column;
+  }
+
+  .home .formResults .row > label {
+    flex: 1;
+    overflow-wrap: anywhere;
+  }
+
+  .home .results {
+    overflow-x: auto;
+  }
 }
 </style>
